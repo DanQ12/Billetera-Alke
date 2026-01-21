@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    background-color: hsl(251, 97%, 26%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2{
+    margin: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+h3{
+    margin-top: 10px;
+    text-align: center;
+}
+
+p{
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+form{
+    margin: 0 15px 20px 15px;
+}
+
+ul{
+    margin: 0 15px;
+    padding-bottom: 20px;
+}
+
+.cuadro-central{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 90%;
+    max-width: 800px;
+    background-color: #eee;
+    border-radius: 10px;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.4);
+}
+
+.ingresar{
+    background-color: #fff;
+    border: solid 1px black;
+    margin-top:  10px;
+}
+
+.positive{
+    color: #077422;
+    font-weight: 500;
+}
+
+.negative{
+    color: #b31111;
+    font-weight: 500;
+}
+
+.saldo{
+    font-size: 60px;
+    color: #077422; 
+}
+
+.selected-contact{
+    background-color: #190281;
+    color: #eee;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+}
+
+.navbar-nav{
+    padding: 0;
+}
+
+.nav-item{
+    border: none;
+}
+
+#contact-search{
+    margin-bottom: 10px;
+}
+
+
+#message{
+    margin-bottom: 10px;
+}
+
+#messageMenu{
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+#collapse-btn{
+    margin: 0 15px;
+}
+
+#collapse-money{
+    margin: 0 15px;
+    padding-bottom: 20px;
+}
+
+#collapse-contact{
+    padding-top: 15px;
+}
+
+#alert-container{
+    display: none;
+}
+
+#navegacion{
+    background-color: #007bff;
+    padding:0;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 10px;
+}
+
+#form-transaction{
+    margin-top: 10px;
+}
