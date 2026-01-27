@@ -4,23 +4,46 @@
     box-sizing: border-box;
 }
 
+:root{
+    --bg-color:#37303e;
+    --light-color: #e6dddc;
+    --main-color: #cb3963;
+    --accent-color:#ef994c; 
+    --space-small: 10px;
+    --space-medium: 15px;
+    --space-big: 20px;
+}
+
 main{
-    background-color: hsl(251, 97%, 26%);
-    height: 100vh;
+    background-color: var(--bg-color);  
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 h2{
-    margin: 10px;
-    width: 100%;
+    background-color: var(--bg-color);
+    color: var(--main-color);
+    border: 4px solid var(--accent-color);
+    margin: var(--space-small) auto;
+    width: 60%;
+    font-size: 2.5rem;
     text-align: center;
+    padding: var(--space-small);
+    border-radius: 120px;
 }
 
 h3{
+    color: var(--main-color);
+    font-weight: 6  00;
     margin-top: 10px;
     text-align: center;
+}
+
+h5{
+    font-size: 1.5rem;
+    font-weight: 600;
 }
 
 p{
@@ -29,7 +52,9 @@ p{
 }
 
 form{
-    margin: 0 15px 20px 15px;
+    margin: 0 var(--space-medium) var(--space-big) var(--space-medium);
+    padding: var(--space-small);
+    border-radius: 10px;
 }
 
 ul{
@@ -43,16 +68,165 @@ ul{
     justify-content: center;
     width: 90%;
     max-width: 800px;
-    background-color: #eee;
+    min-width: 370px;
+    background-color: var(--light-color);
     border-radius: 10px;
-    box-shadow: 5px 5px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.1);
+    
 }
 
-.ingresar{
-    background-color: #fff;
-    border: solid 1px black;
-    margin-top:  10px;
+.fa-address-card{
+    color: var(--accent-color);
+    font-size: 6rem;
 }
+
+.form-label{
+    color: var(--main-color);
+}
+
+.form-control{
+    background-color: var(--light-color);
+    animation: all 0.2s;
+    color: var(--bg-color);
+}
+
+.form-control:focus{
+    color: var(--main-color);
+    border: var(--accent-color) 3px solid;
+}
+
+.input-group .btn{
+    color: var(--main-color);
+    border-color: var(--main-color);
+}
+
+.input-group .btn:hover{
+    background-color: var(--main-color);
+    color: var(--bg-color);
+}
+
+.input-group .btn:active{
+    background-color: var(--accent-color);
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    width: 100%;
+    margin-bottom: var(--space-medium);
+}
+
+.btn-link{
+    background-color: var(--light-color);
+    margin: 0 auto;
+    font-size: 14px;
+    background-color: var(--bg-color);
+    color: var(--accent-color);
+    animation: all 0.2s;
+}
+
+.btn-link:hover{
+    color: var(--main-color);
+}
+
+.btn-link:active, .btn-link.active, .btn:first-child:active{
+    background-color: var(--accent-color);
+    color: var(--main-color);
+}
+
+.btn-primary{
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    font-size: 1.5rem;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-primary:hover{
+    background-color: var(--main-color);
+    color: var(--bg-color);
+}
+
+.btn-primary:active, .btn-primary.active, .btn:first-child:active{
+    background-color: var(--bg-color);
+    border: 4px solid var(--accent-color);
+    color: var(--main-color);
+}
+
+.modal-header{
+    background-color: var(--bg-color);
+    color: var(--main-color);
+}
+
+.btn-close{
+    background-color: var(--accent-color);
+}
+
+.modal-body{
+    background-color: var(--light-color);
+    border-radius: 5px;
+}
+
+.modal-body .form-control{
+    background-color: var(--bg-color);
+    color: var(--main-color);
+}
+
+.modal-body .form-control::placeholder{
+    color: var(--main-color);
+}
+
+.hint{
+    color: var(--main-color);
+    font-size: 11px;
+    font-weight: 200;
+    display: block;
+    margin-bottom: var(--space-small);
+}
+
+.navbar{
+    background-color: var(--accent-color);
+    padding:0;
+    border-radius: var(--space-small) var(--space-small) 0 0;
+    margin-bottom: var(--space-small);
+}
+
+.navbar-nav{
+    padding: 0;
+}
+
+.nav-item {
+    border: none;
+}
+
+.btn-primary:not(:disabled):not(.disabled):active, .btn-primary:focus{
+    background-color: var(--bg-color);
+    color: var(--main-color);
+    border: 3px solid var(--main-color);
+}
+
+.card{
+    width: 80%;
+    min-width: 350px;
+    margin: 0 auto var(--space-big);
+    border-radius: 10px;
+    border: 1px solid var(--main-color);
+}
+
+.card-title{
+    margin-top: var(--space-small);
+    font-size: 20px;
+    font-weight: bold;
+    color: #cb3963;
+}
+
+.saldo{
+    font-size: 50px;
+    font-weight: 700;
+    color: #077422; 
+}
+
 
 .positive{
     color: #077422;
@@ -64,27 +238,52 @@ ul{
     font-weight: 500;
 }
 
-.saldo{
-    font-size: 60px;
-    color: #077422; 
-}
-
 .selected-contact{
-    background-color: #190281;
-    color: #eee;
+    background-color: var(--main-color);
+    color: var(--bg-color);
+    font-weight: bold;
 }
 
-.btn-container{
-    display: flex;
-    justify-content: center;
+#login-form{
+    background-color: var(--bg-color);
+    border: 4px solid var(--accent-color);
 }
 
-.navbar-nav{
-    padding: 0;
+#collapse-info{
+    background-color: var(--main-color);
+    color: var(--bg-color);
+    margin-bottom: var(--space-medium);
+    border-radius: 5px;
+    padding:  var(--space-small);
+    text-align: center;
+    font-weight: 500;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.nav-item{
-    border: none;
+#registration-form input{
+    border:2px solid var(--main-color);
+    color: var(--bg-color);
+    margin-bottom: var(--space-small)
+}
+
+#registration-form button{
+    margin-bottom: var(--space-small);
+}
+
+#registration-btn{
+    margin-top: var(--space-medium);
+    margin-bottom: 0;
+}
+
+#monto, #contact-search, #money{
+    background-color: var(--bg-color);
+    color: var(--main-color);
+    border: 1px solid var(--main-color);
+}
+
+#monto::placeholder, #contact-search::placeholder, #money::placeholder{
+    color: var(--main-color);
 }
 
 #contact-search{
@@ -111,18 +310,13 @@ ul{
 }
 
 #collapse-contact{
-    padding-top: 15px;
+    background-color: var(--bg-color);
+    border: 3px solid var(--main-color);
+    margin-bottom: var(--space-big);
 }
 
 #alert-container{
     display: none;
-}
-
-#navegacion{
-    background-color: #007bff;
-    padding:0;
-    border-radius: 10px 10px 0 0;
-    margin-bottom: 10px;
 }
 
 #form-transaction{
